@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOID RUNNER</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+
+    <button class="back-button" onclick="location.href='index.html'">←</button>
+
+    <h1>VOID RUNNER</h1>
+
+    <div id="score">
+        SCORE: 0
+    </div>
+
+    <div id="game">
+        <div id="player"></div>
+    </div>
+
+    <div id="gameOver">
+        <h2>GAME OVER</h2>
+
+        <p>
+            Ваш счёт:
+            <span id="finalScore">0</span>
+        </p>
+
+        <button id="restartButton">
+            🔄 Начать заново
+        </button>
+
+        <button onclick="location.href='index.html'">
+            🏠 На главную
+        </button>
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+    body {
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 100vh;
+
+    background:
+    radial-gradient(circle at center, #2b0050 0%, #120022 35%, #050505 100%);
+
+    color: white;
+
+    font-family: Poppins, sans-serif;
+    }
+
+h1 {
+    color: #b026ff;
+    
+    text-shadow:
+    0px 0px 10px #b026ff,
+    0px 0px 20px #b026ff,
+    0px 0px 40px #b026ff;
+}
+
+#game {
+
+    width: 800px;
+    height: 400px;
+
+    background: #111;
+
+    border: 3px solid #b026ff;
+
+    box-shadow:
+    0px 0px 20px #b026ff;
+    
+    margin: 30px auto;
+
+    position: relative;
+
+    overflow: hidden;
+}
+#player {
+    width: 40px;
+    height: 40px;
+
+    background: #b026ff;
+
+    position: absolute;
+    bottom: 20px;
+    left: 50px;
+
+    border-radius: 10px;
+
+    box-shadow:
+    0px 0px 20px #b026ff;
+}
+#score {
+    color: #b026ff;
+    font-size: 20px;
+
+    text-shadow:
+    0px 0px 10px #b026ff,
+    0px 0px 20px #b026ff;
+}
+
+.obstacle {
+    width: 40px;
+    height: 40px;
+
+    background: red;
+
+    position: absolute;
+    
+    bottom: 20px;
+    right: 0;
+}
+
+.back-button {
+    position: fixed;
+
+    top: 20px;
+    left: 20px;
+
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    background: rgba(176, 38, 255, 0.2);
+
+    color: white;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    transform: scale(1.1);
+
+    background: #b026ff;
+
+    box-shadow: 0 0 20px #b026ff;
+}
